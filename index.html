@@ -1,99 +1,340 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Web Inspector: Cookie Editor — Safari CSS, JSON &amp; DevTools</title>
-  <meta name="description" content="Inspect DOM &amp; CSS box models, edit cookies and LocalStorage, format JSON, capture console logs, and sample page colors &amp; fonts right inside Safari on Mac, iPhone, and iPad. 100% local.">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Web Inspector Kit — Safari CSS, Cookie, JSON &amp; SEO DevTools</title>
+  <meta name="description" content="Inspect CSS box models &amp; WCAG contrast, edit Cookie Jars, format JSON &amp; decode JWTs offline, and audit page SEO, OpenGraph &amp; JSON-LD inside Safari on Mac, iPhone, and iPad." />
+  <link rel="canonical" href="https://geometry-dash-4all.github.io/web-inspector-site/" />
+  <meta property="og:title" content="Web Inspector Kit — Safari CSS, Cookie, JSON &amp; SEO DevTools" />
+  <meta property="og:description" content="Inspect CSS &amp; WCAG contrast, edit cookies, format JSON &amp; JWTs offline, and run live SEO &amp; JSON-LD audits inside Safari — 100% on-device." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://geometry-dash-4all.github.io/web-inspector-site/" />
+  <meta property="og:image" content="https://geometry-dash-4all.github.io/web-inspector-site/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Web Inspector Kit — Safari CSS, Cookie, JSON &amp; SEO DevTools" />
+  <meta name="twitter:image" content="https://geometry-dash-4all.github.io/web-inspector-site/og-image.png" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Web Inspector Kit",
+    "operatingSystem": "macOS, iOS, iPadOS",
+    "applicationCategory": "DeveloperApplication",
+    "softwareVersion": "1.2.0",
+    "offers": {
+      "@type": "Offer",
+      "price": "3.99",
+      "priceCurrency": "USD"
+    },
+    "url": "https://geometry-dash-4all.github.io/web-inspector-site/",
+    "image": "https://geometry-dash-4all.github.io/web-inspector-site/og-image.png",
+    "description": "100% on-device Safari Web Extension and native SwiftUI Companion App for CSS & WCAG inspection, Cookie Jar editing, offline JSON & JWT decoding, and SEO / JSON-LD auditing."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Are my cookies, JWT tokens, or JSON payloads ever uploaded to a server?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Never. Web Inspector Kit executes 100% locally on your Mac, iPhone, or iPad with zero external servers, zero analytics, and Data Not Collected privacy."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does the new SEO & JSON-LD Inspector check?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The SEO tab inspects title length, meta description, canonical URL, OpenGraph & Twitter cards, H1 heading counts, missing image alt attributes, and extracts Schema.org JSON-LD @type badges with a 1-click audit report copy."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Web Inspector Kit a one-time Universal Purchase?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. A single purchase covers macOS, iOS, and iPadOS, including both the Safari Web Extension and the native SwiftUI Companion App."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">
-        <img src="icon.png" alt="Web Inspector: Cookie Editor icon" class="brand-img">
-        <span>Web Inspector</span>
+  <div class="wrap">
+    <header class="nav">
+      <a class="nav-brand" href="./">
+        <img src="icon.png" alt="Web Inspector Kit icon" />
+        <span>Web Inspector Kit</span>
       </a>
       <nav class="nav-links">
-        <a href="index.html#features">Features</a>
-        <a href="index.html#companion">Companion App</a>
+        <a href="#features">Features</a>
+        <a href="#devtools-sandbox">Live Sandbox</a>
         <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="privacy.html">Privacy</a>
       </nav>
-    </div>
-  </header>
+    </header>
 
-  <main>
     <section class="hero">
-      <div class="container hero-inner">
-        <span class="badge">Universal for Mac, iPhone &amp; iPad Safari • $3.99 One-Time</span>
-        <h1>Inspect DOM, CSS Box Models, Cookies &amp; JSON right inside Safari.</h1>
-        <p class="lead"><strong>Web Inspector: Cookie Editor</strong> pairs a fast Safari Web Extension with a full native SwiftUI developer companion app. Edit cookies &amp; LocalStorage, prettify JSON APIs, capture console logs, decode JWTs offline, and verify WCAG 2.1 contrast—<strong>100% on your device.</strong></p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="support.html">Safari Setup Guide</a>
-          <a class="btn btn-secondary" href="privacy.html">Read Privacy Commitment</a>
+      <div class="pill">Safari Web Extension + Native App • Mac, iPhone &amp; iPad</div>
+      <h1>Inspect CSS, Cookies, JSON &amp; SEO Right Inside Safari</h1>
+      <p class="lead">
+        Web Inspector Kit v1.2.0 combines a fast 4-tab Safari DevTools extension with a native SwiftUI Companion App — featuring live DOM &amp; WCAG contrast checks, Cookie Jar import/export, offline JSON &amp; JWT decoding, and instant SEO &amp; JSON-LD auditing.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="support.html">Safari Setup Guide</a>
+        <a class="btn secondary" href="#devtools-sandbox">Try Live DevTools Sandbox</a>
+      </div>
+      <div class="trust-bar">
+        <span>✓ 100% On-Device Processing</span>
+        <span>✓ Data Not Collected</span>
+        <span>✓ One-Time Universal Purchase</span>
+        <span>✓ Zero External Requests</span>
+      </div>
+    </section>
+
+    <!-- 3-Column Screenshot Showcase -->
+    <section class="showcase-grid">
+      <figure class="card showcase-card">
+        <img src="assets/preview-1.jpg" alt="Web Inspector Kit Safari DOM, CSS Box Model and WCAG Contrast Inspector" loading="lazy" />
+        <figcaption>Live DOM Element Picker, Font Stack &amp; WCAG AA/AAA Contrast</figcaption>
+      </figure>
+      <figure class="card showcase-card">
+        <img src="assets/preview-2.jpg" alt="Web Inspector Kit Live SEO, OpenGraph, JSON-LD Audit and Cookie Jar Editor" loading="lazy" />
+        <figcaption>SEO / Meta / OpenGraph / JSON-LD Audit &amp; Cookie Jar Editor</figcaption>
+      </figure>
+      <figure class="card showcase-card">
+        <img src="assets/preview-3.jpg" alt="Web Inspector Kit Native SwiftUI Companion App on iPhone and iPad" loading="lazy" />
+        <figcaption>Native SwiftUI Companion App with .json FileDocument Import/Export</figcaption>
+      </figure>
+    </section>
+
+    <div id="features" class="section-head">
+      <h2>Six Developer Superpowers Built for Safari</h2>
+      <p>Clean Apple 3-layer tactile depth across Mac, iPhone, and iPad — running completely offline on your device.</p>
+    </div>
+
+    <section class="grid-3">
+      <article class="card">
+        <div class="card-icon">⌖</div>
+        <h3>DOM, CSS &amp; WCAG Contrast</h3>
+        <p>Hover any page element to inspect box model spacing, computed fonts, HEX/HSL colors, and WCAG 2.1 AA/AAA ratios — plus live inline CSS editing and <code>designMode</code>.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🍪</div>
+        <h3>Cookie Jar &amp; Storage Editor</h3>
+        <p>Search and filter cookies by <code>Secure</code>, <code>HttpOnly</code>, or <code>Session</code> flags, edit values inline, and import or export portable JSON Cookie Jars.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">{ }</div>
+        <h3>JSON &amp; JWT Formatter</h3>
+        <p>Format or minify JSON with line/column syntax diagnostics, decode JWT headers &amp; expiry offline, and load page <code>localStorage</code> or inline JSON-LD in one tap.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">✦</div>
+        <h3>Live SEO &amp; JSON-LD Audit</h3>
+        <p>Inspect <code>&lt;title&gt;</code> length, meta description, canonical URL, OpenGraph &amp; Twitter cards, H1 counts, missing image <code>alt</code> tags, and Schema.org <code>@type</code> pills.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">⇄</div>
+        <h3>Network cURL &amp; Context Menus</h3>
+        <p>Capture live <code>fetch</code> &amp; <code>XHR</code> requests with 1-click Copy as cURL, audit accessibility highlights, and launch inspections straight from Safari right-click menus.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">⌘</div>
+        <h3>Native SwiftUI Companion App</h3>
+        <p>Includes a full native workbench on macOS, iOS, and iPadOS with <code>UTType.json</code> FileDocument import/export, JSON Path queries, and a WCAG Color Lab.</p>
+      </article>
+    </section>
+
+    <!-- Interactive Live JSON Formatter, JWT Decoder & WCAG Contrast Checker -->
+    <section id="devtools-sandbox" class="tool-box">
+      <div class="tool-head">
+        <div>
+          <h2>Live JSON Formatter, JWT Decoder &amp; WCAG Contrast Checker</h2>
+          <p style="margin:0;color:var(--muted);">Test Web Inspector Kit's core on-device engines right here in your browser — nothing leaves this page.</p>
+        </div>
+        <div class="tool-tabs" role="tablist">
+          <button class="tool-tab active" data-sandbox-tab="json" role="tab" aria-selected="true">JSON &amp; JWT</button>
+          <button class="tool-tab" data-sandbox-tab="wcag" role="tab" aria-selected="false">WCAG Contrast</button>
         </div>
       </div>
-    </section>
 
-    <section id="features" class="section">
-      <div class="container">
-        <h2>Complete developer inspection built natively for Safari</h2>
-        <div class="grid">
-          <article class="card">
-            <h3>DOM, Inline CSS &amp; Design Mode</h3>
-            <p>Hover any element inside an isolated Shadow DOM overlay, then lock into a smooth scrollable drawer (<code>Console | Network | A11y | Styles</code>) to edit inline CSS live, toggle <code>contentEditable</code> / <code>designMode</code>, and verify WCAG 2.1 contrast.</p>
-          </article>
-          <article class="card">
-            <h3>Cookie &amp; Storage Editor</h3>
-            <p>Search, filter by Secure/HttpOnly/Session flags, add, edit, delete, clear, and import/export cookies in JSON, Netscape, or Set-Cookie formats—plus live LocalStorage &amp; SessionStorage editing and 1-click Native Workbench handoff.</p>
-          </article>
-          <article class="card">
-            <h3>Network Monitor &amp; Auto JSON</h3>
-            <p>Capture live <code>fetch</code> and <code>XMLHttpRequest</code> calls with status, latency, and response preview—plus 1-click <strong>Copy as cURL</strong> and automatic collapsible tree formatting for JSON APIs.</p>
-          </article>
-          <article class="card">
-            <h3>One-Click A11y Audit &amp; Console</h3>
-            <p>Audit missing <code>img[alt]</code>, unlabeled buttons and inputs, heading skips, and low-contrast text with on-page highlights—alongside a scrollable console drawer, color palette, fonts, and offline JWT decoder.</p>
-          </article>
+      <div class="tool-panel active" id="sandbox-json">
+        <div class="tool-field" style="margin-top:4px;">
+          <label for="sbJsonInput">JSON Payload or JWT Token</label>
+          <textarea id="sbJsonInput" rows="4">{"app":"Web Inspector Kit","version":"1.2.0","features":["CSS","Cookies","JSON","SEO"],"onDevice":true}</textarea>
         </div>
+        <div class="tool-actions">
+          <button class="btn primary sm" id="sbFormatBtn" type="button">Format / Decode</button>
+          <button class="btn secondary sm" id="sbMinifyBtn" type="button">Minify JSON</button>
+          <button class="btn secondary sm" id="sbSampleJwtBtn" type="button">Load Sample JWT</button>
+        </div>
+        <div class="tool-out" id="sbJsonOutput">Ready</div>
+      </div>
+
+      <div class="tool-panel" id="sandbox-wcag">
+        <div class="tool-grid">
+          <div class="tool-field">
+            <label for="sbFgHex">Foreground HEX</label>
+            <input id="sbFgHex" type="text" value="#0F172A" placeholder="#0F172A" />
+          </div>
+          <div class="tool-field">
+            <label for="sbBgHex">Background HEX</label>
+            <input id="sbBgHex" type="text" value="#FFFFFF" placeholder="#FFFFFF" />
+          </div>
+        </div>
+        <div class="tool-out" id="sbWcagOutput">Checking contrast…</div>
       </div>
     </section>
 
-    <section id="companion" class="section alt">
-      <div class="container">
-        <h2>Native SwiftUI Developer Companion App Included</h2>
-        <p class="sub">Buy once ($3.99 Universal Purchase) for Mac, iPhone, and iPad.</p>
-        <ul class="checklist">
-          <li><strong>JSON Workbench:</strong> Format, minify, validate with error diagnostics, run JSON Path queries, load sample payloads, and export <code>.json</code> files locally.</li>
-          <li><strong>Cookie &amp; Storage Sandbox:</strong> Parse <code>Set-Cookie</code> headers, <code>Cookie</code> headers, Netscape files, or JSON cookie dumps; inspect flags; edit and export cleanly.</li>
-          <li><strong>Offline JWT &amp; Base64 Decoder:</strong> Inspect JWT headers, payloads, and live expiry countdowns alongside UTF-8 Base64, Base64URL, and URL encoding—never sending tokens anywhere.</li>
-          <li><strong>CSS Color &amp; WCAG 2.1 Contrast Lab:</strong> Convert HEX/RGB/HSL values, verify AA &amp; AAA accessibility contrast live, and preview CSS Box Model spacing rules.</li>
-        </ul>
-      </div>
+    <div class="section-head">
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <section class="faq-grid">
+      <article class="card">
+        <h3>Does Web Inspector Kit track my browsing?</h3>
+        <p>No. Every DOM check, cookie edit, JSON format, JWT decode, and SEO audit runs 100% locally on your Mac, iPhone, or iPad with zero external servers or telemetry.</p>
+      </article>
+      <article class="card">
+        <h3>What does the SEO tab inspect?</h3>
+        <p>It evaluates <code>&lt;title&gt;</code> length, meta description, canonical URL, OpenGraph / Twitter tags, <code>H1</code> heading count, missing image <code>alt</code> attributes, and all JSON-LD <code>@type</code> schemas.</p>
+      </article>
+      <article class="card">
+        <h3>Does one purchase cover Mac, iPhone, and iPad?</h3>
+        <p>Yes. Web Inspector Kit is a one-time Universal Purchase covering macOS, iOS, and iPadOS, including both the Safari Extension and native SwiftUI Companion App with zero recurring fees.</p>
+      </article>
     </section>
 
-    <section id="privacy" class="section">
-      <div class="container">
-        <h2>100% On-Device Privacy — Data Not Collected</h2>
-        <p class="sub">Zero accounts. Zero cloud servers. Zero analytics. Zero tracking.</p>
-        <ul class="checklist">
-          <li><strong>Strictly Local Execution:</strong> Every DOM inspection, cookie edit, JSON parse, and JWT decode happens exclusively inside Safari or the native companion app on your Apple device.</li>
-          <li><strong>Zero External Requests:</strong> All extension assets and DevTools utilities are bundled locally with zero external CDNs or telemetry endpoints.</li>
-          <li><strong>One-Time Universal Purchase:</strong> Full access on Mac, iPhone, and iPad with zero recurring fees or ads.</li>
-        </ul>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2026 Web Inspector: Cookie Editor for Safari</span>
-      <div class="footer-links">
+    <footer class="site">
+      <div>
+        <a href="./">Home</a>
         <a href="support.html">Support</a>
         <a href="privacy.html">Privacy Policy</a>
       </div>
-    </div>
-  </footer>
+      <div>© 2026 Web Inspector Kit. All rights reserved.</div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      // Tab switching
+      document.querySelectorAll('[data-sandbox-tab]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-sandbox-tab');
+          document.querySelectorAll('[data-sandbox-tab]').forEach(function (b) {
+            var active = b.getAttribute('data-sandbox-tab') === target;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-selected', String(active));
+          });
+          document.querySelectorAll('.tool-panel').forEach(function (p) {
+            p.classList.toggle('active', p.id === 'sandbox-' + target);
+          });
+        });
+      });
+
+      // Offline JSON & JWT Engine
+      function b64UrlDecode(str) {
+        var norm = String(str || '').trim().replace(/-/g, '+').replace(/_/g, '/');
+        while (norm.length % 4) norm += '=';
+        var bin = atob(norm);
+        var bytes = new Uint8Array(bin.length);
+        for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        return new TextDecoder('utf-8').decode(bytes);
+      }
+
+      function b64UrlEncode(text) {
+        var bytes = new TextEncoder().encode(String(text || ''));
+        var bin = '';
+        for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+        return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+      }
+
+      function runJsonOrJwt(minify) {
+        var input = document.getElementById('sbJsonInput').value.trim();
+        var out = document.getElementById('sbJsonOutput');
+        if (!input) {
+          out.textContent = 'Paste a JSON payload or JWT token above.';
+          return;
+        }
+        var cleaned = input.replace(/^Bearer\s+/i, '').trim();
+        var parts = cleaned.split('.');
+        if ((parts.length === 2 || parts.length === 3) && /^[A-Za-z0-9\-_]+$/.test(parts[0]) && /^[A-Za-z0-9\-_]+$/.test(parts[1])) {
+          try {
+            var header = JSON.parse(b64UrlDecode(parts[0]));
+            var payload = JSON.parse(b64UrlDecode(parts[1]));
+            out.innerHTML = '<span class="tone-good">✓ Decoded JWT (' + (header.alg || 'JWT') + ')</span>\n' +
+              JSON.stringify({ header: header, payload: payload }, null, 2);
+            return;
+          } catch (e) {}
+        }
+        try {
+          var parsed = JSON.parse(input);
+          var formatted = minify ? JSON.stringify(parsed) : JSON.stringify(parsed, null, 2);
+          var keys = typeof parsed === 'object' && parsed !== null ? Object.keys(parsed).length : 1;
+          out.innerHTML = '<span class="tone-good">✓ Valid JSON (' + keys + ' top-level entries)</span>\n' + formatted;
+        } catch (err) {
+          out.innerHTML = '<span class="tone-danger">✕ Invalid JSON:</span> ' + (err && err.message ? err.message : 'Syntax error');
+        }
+      }
+
+      document.getElementById('sbFormatBtn').addEventListener('click', function () { runJsonOrJwt(false); });
+      document.getElementById('sbMinifyBtn').addEventListener('click', function () { runJsonOrJwt(true); });
+      document.getElementById('sbJsonInput').addEventListener('input', function () { runJsonOrJwt(false); });
+      document.getElementById('sbSampleJwtBtn').addEventListener('click', function () {
+        var now = Math.floor(Date.now() / 1000);
+        var h = b64UrlEncode(JSON.stringify({ alg: 'HS256', typ: 'JWT' }));
+        var p = b64UrlEncode(JSON.stringify({ sub: 'dev_120', app: 'Web Inspector Kit', scope: 'seo:audit cookies:edit', exp: now + 3600 }));
+        document.getElementById('sbJsonInput').value = h + '.' + p + '.offline_signature_preview';
+        runJsonOrJwt(false);
+      });
+      runJsonOrJwt(false);
+
+      // WCAG 2.1 Contrast Checker
+      function parseHex(raw) {
+        var s = String(raw || '').trim().replace(/^#/, '');
+        if (s.length === 3) s = s[0] + s[0] + s[1] + s[1] + s[2] + s[2];
+        if (!/^[0-9a-fA-F]{6}$/.test(s)) return null;
+        return {
+          r: parseInt(s.slice(0, 2), 16),
+          g: parseInt(s.slice(2, 4), 16),
+          b: parseInt(s.slice(4, 6), 16)
+        };
+      }
+      function lum(c) {
+        var lin = function (v) {
+          var n = v / 255;
+          return n <= 0.03928 ? n / 12.92 : Math.pow((n + 0.055) / 1.055, 2.4);
+        };
+        return 0.2126 * lin(c.r) + 0.7152 * lin(c.g) + 0.0722 * lin(c.b);
+      }
+      function updateWcag() {
+        var fg = parseHex(document.getElementById('sbFgHex').value);
+        var bg = parseHex(document.getElementById('sbBgHex').value);
+        var out = document.getElementById('sbWcagOutput');
+        if (!fg || !bg) {
+          out.innerHTML = '<span class="tone-warn">Enter valid 3-digit or 6-digit HEX colors (e.g. #0F172A and #FFFFFF).</span>';
+          return;
+        }
+        var l1 = lum(fg), l2 = lum(bg);
+        var ratio = (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+        var rounded = Math.round(ratio * 100) / 100;
+        var grade = ratio >= 7 ? 'AAA Pass' : ratio >= 4.5 ? 'AA Pass' : ratio >= 3 ? 'AA Large Only' : 'Fail';
+        var tone = ratio >= 4.5 ? 'tone-good' : ratio >= 3 ? 'tone-warn' : 'tone-danger';
+        out.innerHTML = '<span class="' + tone + '">Contrast Ratio: ' + rounded.toFixed(2) + ' : 1 — ' + grade + '</span>\n' +
+          'WCAG AA Normal (>= 4.5:1): ' + (ratio >= 4.5 ? 'PASS' : 'FAIL') + '  •  WCAG AAA Normal (>= 7.0:1): ' + (ratio >= 7 ? 'PASS' : 'FAIL');
+      }
+      document.getElementById('sbFgHex').addEventListener('input', updateWcag);
+      document.getElementById('sbBgHex').addEventListener('input', updateWcag);
+      updateWcag();
+    })();
+  </script>
 </body>
 </html>

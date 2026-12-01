@@ -1,84 +1,77 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Support — Web Inspector: Cookie Editor for Safari</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support &amp; Safari Setup — Web Inspector Kit</title>
+  <meta name="description" content="Setup guide, keyboard shortcuts, and support for Web Inspector Kit on Mac, iPhone, and iPad Safari." />
+  <link rel="canonical" href="https://geometry-dash-4all.github.io/web-inspector-site/support.html" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">
-        <img src="icon.png" alt="Web Inspector: Cookie Editor icon" class="brand-img">
-        <span>Web Inspector</span>
+  <div class="wrap">
+    <header class="nav">
+      <a class="nav-brand" href="./">
+        <img src="icon.png" alt="Web Inspector Kit icon" />
+        <span>Web Inspector Kit</span>
       </a>
       <nav class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="./">Home</a>
+        <a href="support.html" class="active">Support</a>
+        <a href="privacy.html">Privacy</a>
       </nav>
-    </div>
-  </header>
+    </header>
+  </div>
 
-  <main class="section">
-    <div class="container prose">
-      <h1>Web Inspector: Cookie Editor — Support &amp; Setup</h1>
-      <p>Follow the quick guide below to enable <strong>Web Inspector: Cookie Editor</strong> in Safari on Mac, iPhone, or iPad, or submit a support ticket anytime.</p>
+  <main class="prose" id="install">
+    <h1>Support &amp; Safari Setup</h1>
+    <p>Enable <strong>Web Inspector Kit</strong> in Safari on Mac, iPhone, or iPad in under 30 seconds, or reach our support team anytime.</p>
 
-      <h2>Enable in Safari on Mac</h2>
-      <ol>
-        <li>Open <strong>Web Inspector Kit</strong> from Applications and select <strong>Safari Setup</strong>.</li>
-        <li>Click <strong>Open Safari Extension Settings</strong> and check the box next to <strong>Web Inspector: Cookie Editor</strong>.</li>
-        <li>Grant website access for the sites you inspect so the extension can read/edit cookies, inspect DOM &amp; CSS box models, and auto-format JSON responses.</li>
-      </ol>
+    <h2>Enable in Safari on Mac</h2>
+    <ol>
+      <li>Open <strong>Web Inspector Kit</strong> from your Applications folder and select <strong>Safari Setup</strong>.</li>
+      <li>Click <strong>Open Safari Extension Settings</strong> and check <strong>Web Inspector: Cookie Editor</strong>.</li>
+      <li>Allow website access so the extension can inspect CSS &amp; WCAG contrast, edit Cookie Jars, format JSON, and run SEO &amp; JSON-LD audits.</li>
+    </ol>
 
-      <h2>Enable in Safari on iPhone &amp; iPad</h2>
-      <ol>
-        <li>Open <strong>Settings → Apps → Safari → Extensions</strong>.</li>
-        <li>Tap <strong>Web Inspector: Cookie Editor</strong> and turn <strong>Allow Extension</strong> ON.</li>
-        <li>Under Permissions, choose <strong>Allow</strong> for All Websites (or specific sites you debug).</li>
-        <li>In Safari, tap the Extensions button in the address bar and choose <strong>Web Inspector</strong>.</li>
-      </ol>
+    <h2>Enable in Safari on iPhone &amp; iPad</h2>
+    <ol>
+      <li>Open <strong>Settings → Apps → Safari → Extensions</strong>.</li>
+      <li>Tap <strong>Web Inspector: Cookie Editor</strong> and turn <strong>Allow Extension</strong> ON.</li>
+      <li>Set permissions to <strong>Allow</strong> for the websites you inspect.</li>
+      <li>In Safari, tap the Extensions button in the address bar and choose <strong>Web Inspector</strong>.</li>
+    </ol>
 
-      <h2>Keyboard Shortcuts (macOS Safari)</h2>
-      <ul>
-        <li><strong>Option + Shift + I</strong> — Toggle the interactive Element &amp; CSS Box Model Picker.</li>
-        <li><strong>Option + Shift + C</strong> — Open or close the scrollable On-Page DevTools Drawer (Console, Network, A11y &amp; Styles).</li>
-      </ul>
+    <h2>Keyboard Shortcuts &amp; Context Menus (macOS Safari)</h2>
+    <ul>
+      <li><strong>Option + Shift + I</strong> — Toggle the interactive DOM Element &amp; CSS Box Model Picker.</li>
+      <li><strong>Option + Shift + C</strong> — Toggle the scrollable On-Page DevTools Drawer (Console, Network, A11y, Styles, SEO).</li>
+      <li><strong>Right-Click Context Menus</strong> — Trigger <em>Inspect Element CSS &amp; Contrast</em>, <em>Format Selected JSON / Decode JWT</em>, or <em>Run SEO &amp; OpenGraph Audit</em> directly on any webpage.</li>
+    </ul>
 
-      <h2>What's New in v1.1.0</h2>
-      <ul>
-        <li><strong>Live fetch / XHR Network Monitor:</strong> Filter requests by method or status, preview responses, and copy any request as a ready-to-run <code>curl</code> command.</li>
-        <li><strong>Live Inline CSS Editor &amp; Design Mode:</strong> Mutate inline CSS declarations directly on any inspected element and toggle <code>contentEditable</code> or <code>document.designMode</code>.</li>
-        <li><strong>One-Click Page A11y Audit:</strong> Detect missing <code>img[alt]</code>, unlabeled buttons/inputs, heading skips, and WCAG contrast failures with on-page highlights.</li>
-        <li><strong>Native Workbench Bridge:</strong> Send cookies, JSON, JWTs, or colors straight from the Safari popup to the Native SwiftUI Companion App.</li>
-      </ul>
+    <h2>What's New in v1.2.0</h2>
+    <ul>
+      <li><strong>4-Tab 3-Layer Apple Depth UI:</strong> Clean grouped layout across <code>Inspect</code>, <code>Cookies</code>, <code>JSON</code>, and <code>SEO</code> tabs in Light &amp; Dark mode with 8-locale localization.</li>
+      <li><strong>Live SEO, OpenGraph &amp; JSON-LD Inspector:</strong> Audits <code>&lt;title&gt;</code> length, meta description, canonical URL, OpenGraph &amp; Twitter cards, H1 count, missing image <code>alt</code> tags, and Schema.org <code>@type</code> pills with 1-click report copy.</li>
+      <li><strong>JSON &amp; JWT Formatter Tab:</strong> Instant JSON prettifier/minifier, offline JWT decoder, plus 1-click loading of page storage and inline JSON-LD.</li>
+      <li><strong>Native FileDocument Import/Export:</strong> Import and export Cookie Jars and JSON snippets cleanly via native <code>UTType.json</code> file pickers in the Companion App.</li>
+    </ul>
 
-      <h2>Frequently Asked Questions</h2>
-      <h3>Are my cookies, LocalStorage keys, or JWT tokens ever uploaded anywhere?</h3>
-      <p>Never. All cookie editing, storage inspection, JSON formatting, and JWT decoding run 100% locally on your Apple device with zero external servers or telemetry.</p>
-
-      <h3>What formats are supported for Cookie import and export?</h3>
-      <p>You can import and export cookies as standard JSON arrays, Netscape <code>cookies.txt</code> files, or raw HTTP <code>Set-Cookie</code> / <code>Cookie</code> headers.</p>
-
-      <h3>How does the Auto JSON Page Formatter work?</h3>
-      <p>When you open a raw JSON API endpoint in Safari, Web Inspector detects the JSON response and renders a searchable, collapsible syntax tree with a 1-click switch back to Raw JSON. You can toggle this anytime from the Inspect tab.</p>
-
-      <h2>Contact Support</h2>
-      <p>Need help, found an issue, or want to suggest an enhancement? Reach us via our official support tracker:<br>
-      <a href="https://github.com/geometry-dash-4all/web-inspector-site/issues/new" rel="noopener">Submit a Support Issue on GitHub →</a></p>
-    </div>
+    <h2>Contact Support</h2>
+    <p>Need help or want to report a site-specific edge case? Open a ticket on our support tracker:<br />
+    <a href="https://github.com/geometry-dash-4all/web-inspector-site/issues/new" rel="noopener">Submit a Support Issue on GitHub →</a></p>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2026 Web Inspector: Cookie Editor for Safari</span>
-      <div class="footer-links">
-        <a href="index.html">Home</a>
+  <div class="wrap">
+    <footer class="site">
+      <div>
+        <a href="./">Home</a>
+        <a href="support.html">Support</a>
         <a href="privacy.html">Privacy Policy</a>
       </div>
-    </div>
-  </footer>
+      <div>© 2026 Web Inspector Kit.</div>
+    </footer>
+  </div>
 </body>
 </html>
