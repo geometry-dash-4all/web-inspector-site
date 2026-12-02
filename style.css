@@ -501,3 +501,78 @@ footer.site a {
 }
 
 footer.site a:hover { color: var(--accent); }
+
+/* Editorial Header + Asymmetric Gallery Refinement */
+.hero {
+  text-align: left;
+  padding: 38px 0 22px;
+  background: transparent;
+  color: var(--text);
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+.hero h1 {
+  margin: 0 0 14px;
+  max-width: 780px;
+  font-size: clamp(32px, 4.1vw, 48px);
+  line-height: 1.08;
+}
+.hero .lead {
+  margin: 0 0 22px;
+  max-width: 680px;
+  color: var(--muted);
+}
+.hero .cta-row {
+  justify-content: flex-start;
+}
+.hero .btn.secondary {
+  background: var(--surface);
+  color: var(--text);
+  border-color: var(--border, var(--hairline, rgba(128, 128, 128, 0.28)));
+}
+.cinema-stage-strip {
+  margin: 0 0 22px;
+  text-align: left;
+}
+.editorial-gallery {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 18px;
+  align-items: start;
+  margin: 10px 0 42px;
+}
+.gallery-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.shot-plain {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+.shot-plain img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--border, var(--hairline, rgba(128, 128, 128, 0.24)));
+}
+.shot-plain figcaption {
+  margin-top: 7px;
+  font-size: 13px;
+  font-weight: 550;
+  color: var(--muted);
+  text-align: left;
+}
+.section-head {
+  text-align: left;
+  max-width: none;
+  margin: 42px 0 20px;
+}
+@media (max-width: 860px) {
+  .editorial-gallery { grid-template-columns: 1fr; }
+}
