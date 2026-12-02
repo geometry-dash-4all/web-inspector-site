@@ -576,3 +576,8 @@ footer.site a:hover { color: var(--accent); }
 @media (max-width: 860px) {
   .editorial-gallery { grid-template-columns: 1fr; }
 }
+
+/* Rendering Performance & Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+}
